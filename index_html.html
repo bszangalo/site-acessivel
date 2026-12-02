@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Física & Segurança Digital - Aprendizado Acessível</title>
+    
+    <!-- Importando fonte de alta legibilidade -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Vinculando a folha de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Controles de Acessibilidade em CSS Puro -->
+    <input type="checkbox" id="toggle-fonte" class="acessibilidade-input" aria-label="Aumentar tamanho da letra">
+    <input type="checkbox" id="toggle-contraste" class="acessibilidade-input" aria-label="Ativar modo de alto contraste escuro">
+
+    <div class="app-wrapper">
+        
+        <!-- Barra Superior de Acessibilidade -->
+        <nav class="barra-acessibilidade" aria-label="Opções de Acessibilidade">
+            <label for="toggle-fonte" class="btn-acessibilidade" role="button" tabindex="0">
+                <span>🔍</span> Aumentar Letra
+            </label>
+            <label for="toggle-contraste" class="btn-acessibilidade" role="button" tabindex="0">
+                <span>🌗</span> Alto Contraste
+            </label>
+        </nav>
+
+        <!-- Cabeçalho Principal -->
+        <header class="cabecalho">
+            <span class="selo-tema">Ciência & Proteção no Dia a Dia</span>
+            <h1>Física Descomplicada e Segurança na Internet</h1>
+            <p class="subtitulo">
+                Descubra como as leis da Física explicam o funcionamento do celular e da internet, e aprenda a se proteger de golpes virtuais com facilidade.
+            </p>
+        </header>
+
+        <!-- Container Principal com Navegação por Abas -->
+        <main class="container-principal">
+            
+            <!-- Inputs ocultos para controlar as abas sem JavaScript -->
+            <input type="radio" name="abas" id="aba-1" class="radio-aba" checked>
+            <input type="radio" name="abas" id="aba-2" class="radio-aba">
+            <input type="radio" name="abas" id="aba-3" class="radio-aba">
+
+            <!-- Botões das Abas -->
+            <div class="menu-abas" role="tablist">
+                <label for="aba-1" class="aba-label" role="tab" tabindex="0">
+                    <span class="aba-icone">📡</span>
+                    <span>1. Ondas & Wi-Fi</span>
+                </label>
+                <label for="aba-2" class="aba-label" role="tab" tabindex="0">
+                    <span class="aba-icone">👓</span>
+                    <span>2. Óptica & Telas</span>
+                </label>
+                <label for="aba-3" class="aba-label" role="tab" tabindex="0">
+                    <span class="aba-icone">🧠</span>
+                    <span>3. Teste Rápido</span>
+                </label>
+            </div>
+
+            <!-- Conteúdo das Abas -->
+            <div class="conteudo-abas">
+                
+                <!-- ==================== ABA 1: ONDAS ELETROMAGNÉTICAS ==================== -->
+                <section id="painel-1" class="painel-conteudo" aria-labelledby="titulo-aba-1">
+                    <article class="cartao">
+                        <h2 id="titulo-aba-1">📡 A Física das Ondas: Como o Wi-Fi Viaja pelo Ar?</h2>
+                        <p>
+                            Na <strong>Física</strong>, estudamos as <strong>ondas eletromagnéticas</strong>. Elas são como ondas invisíveis no mar, mas que viajam pelo ar transportando informações — como mensagens de texto, fotos dos netos e chamadas de vídeo — sem precisar de fios!
+                        </p>
+                        <p>
+                            O roteador da sua casa envia essas ondas em todas as direções, exatamente como uma lâmpada ilumina uma sala inteira.
+                        </p>
+
+                        <!-- Ilustração SVG Didática -->
+                        <div class="ilustracao-box">
+                            <svg viewBox="0 0 400 130" aria-hidden="true">
+                                <!-- Roteador -->
+                                <rect x="40" y="75" width="70" height="25" rx="6" fill="#BE185D"/>
+                                <line x1="60" y1="75" x2="60" y2="45" stroke="#BE185D" stroke-width="5" stroke-linecap="round"/>
+                                <line x1="90" y1="75" x2="90" y2="45" stroke="#BE185D" stroke-width="5" stroke-linecap="round"/>
+                                <!-- Ondas -->
+                                <path d="M 125 50 Q 145 70 125 90" fill="none" stroke="#DB2777" stroke-width="4" stroke-linecap="round"/>
+                                <path d="M 150 35 Q 180 70 150 105" fill="none" stroke="#DB2777" stroke-width="4" stroke-linecap="round"/>
+                                <path d="M 175 20 Q 215 70 175 120" fill="none" stroke="#DB2777" stroke-width="4" stroke-linecap="round"/>
+                                <!-- Celular -->
+                                <rect x="270" y="30" width="55" height="85" rx="8" fill="#831843"/>
+                                <rect x="276" y="40" width="43" height="60" rx="3" fill="#FFF5F7"/>
+                                <circle cx="297" cy="107" r="3" fill="#FFFFFF"/>
+                            </svg>
+                            <p class="legenda-ilustracao">
+                                O roteador espalha ondas invisíveis pelo ar que chegam até o seu celular.
+                            </p>
+                        </div>
+
+                        <!-- Conexão com Segurança Digital -->
+                        <div class="alerta-seguranca">
+                            <h3>🛡️ Segurança Digital: O Perigo do Wi-Fi Público</h3>
+                            <p>
+                                Como as ondas de rádio viajam abertas pelo ar, qualquer pessoa por perto pode tentar "escutar" o sinal se a rede não tiver senha.
+                            </p>
+                            <ul class="lista-passos">
+                                <li><strong>Evite Wi-Fi aberto</strong> (de praças, shoppings ou aeroportos) para abrir aplicativos de banco ou digitar senhas.</li>
+                                <li><strong>Em casa, mantenha a senha do Wi-Fi ativa:</strong> Isso criptografa (embaralha) as ondas físicas para que só você entenda os dados.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- ==================== ABA 2: ÓPTICA E LUZ ==================== -->
+                <section id="painel-2" class="painel-conteudo" aria-labelledby="titulo-aba-2">
+                    <article class="cartao">
+                        <h2 id="titulo-aba-2">👓 Óptica na Prática: A Luz das Telas e a Nossa Visão</h2>
+                        <p>
+                            A <strong>Óptica</strong> é o ramo da Física que estuda a luz e a visão. A tela do celular funciona emitindo milhões de pontinhos luminosos coloridos (vermelho, verde e azul) que se misturam para formar letras e imagens.
+                        </p>
+                        <p>
+                            Com o passar dos anos, a lente natural dos nossos olhos (o cristalino) precisa de um pouco mais de luz e contraste para focar com conforto. Por isso, letras pequenas em telas muito brilhantes causam cansaço visual rápido!
+                        </p>
+
+                        <div class="dica-pratica">
+                            <h3>💡 Dica de Saúde Visual (Física Aplicada)</h3>
+                            <p>
+                                Ajuste o brilho da tela do seu celular para acompanhar a luz do ambiente e ative o <strong>"Filtro de Luz Azul"</strong> (ou Modo Noturno) à noite para dormir melhor.
+                            </p>
+                        </div>
+
+                        <!-- Conexão com Segurança Digital -->
+                        <div class="alerta-seguranca">
+                            <h3>🛡️ Segurança Digital: Cuidado com Golpes Visuais!</h3>
+                            <p>
+                                Golpistas usam truques visuais para enganar nossos olhos, criando páginas falsas idênticas às de bancos ou lojas famosas, mas com letras trocadas no endereço (exemplo: <em>bannco.com</em>).
+                            </p>
+                            <ul class="lista-passos">
+                                <li><strong>Use seus óculos de leitura</strong> antes de clicar em links recebidos por mensagens.</li>
+                                <li><strong>Desconfie de urgências:</strong> Mensagens piscando ou dizendo <em>"Sua conta será bloqueada hoje!"</em> servem para fazer você clicar sem ler direito.</li>
+                                <li><strong>Procure o cadeado 🔒:</strong> Antes de digitar dados em um site, veja se há um pequeno cadeado fechado ao lado do nome do site no topo da tela.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- ==================== ABA 3: QUIZ INTERATIVO ==================== -->
+                <section id="painel-3" class="painel-conteudo" aria-labelledby="titulo-aba-3">
+                    <article class="cartao">
+                        <h2 id="titulo-aba-3">🧠 Pratique o que Você Aprendeu</h2>
+                        <p>
+                            Toque nas perguntas abaixo para revelar a resposta correta e testar seus conhecimentos de Física e Segurança Digital:
+                        </p>
+
+                        <details class="quiz-item">
+                            <summary>
+                                <span>1. Por que não devemos acessar o banco usando o Wi-Fi gratuito de uma praça?</span>
+                                <span class="btn-ver-resposta">Ver Resposta</span>
+                            </summary>
+                            <div class="resposta-quiz">
+                                ✅ Resposta: Porque as ondas eletromagnéticas do Wi-Fi aberto viajam pelo ar sem proteção (criptografia), permitindo que pessoas mal-intencionadas interceptem seus dados e senhas.
+                            </div>
+                        </details>
+
+                        <details class="quiz-item">
+                            <summary>
+                                <span>2. Como a Física explica o cansaço nos olhos ao ler mensagens no celular?</span>
+                                <span class="btn-ver-resposta">Ver Resposta</span>
+                            </summary>
+                            <div class="resposta-quiz">
+                                ✅ Resposta: Pela Óptica! Telas com pouco contraste, letras pequenas ou luz azul muito intensa exigem esforço extra do cristalino (lente natural dos olhos) para focar as imagens.
+                            </div>
+                        </details>
+
+                        <details class="quiz-item">
+                            <summary>
+                                <span>3. Recebi uma mensagem urgente dizendo que ganhei um prêmio ou que meu banco bloqueou minha conta. O que fazer?</span>
+                                <span class="btn-ver-resposta">Ver Resposta</span>
+                            </summary>
+                            <div class="resposta-quiz">
+                                ✅ Resposta: Não clique no link! Coloque seus óculos, respire fundo e ligue diretamente para o número oficial do banco (que está atrás do seu cartão) ou peça ajuda a um familiar de confiança.
+                            </div>
+                        </details>
+                    </article>
+                </section>
+
+            </div>
+        </main>
+
+        <!-- Rodapé -->
+        <footer class="rodape">
+            <p><strong>Guia Educativo Acessível</strong> • Desenvolvido com foco em inclusão digital e divulgação científica.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
